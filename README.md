@@ -1,10 +1,9 @@
 # my-shop
-<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>MyShop — HTML версия (демо)</title>
+  <title>MyShop — HTML версия </title>
   <style>
     /* Минималистичные стили, вдохновлённые тёмной темой Tailwind */
     :root{--bg:#0f1720;--panel:#111827;--muted:#9ca3af;--accent:#f59e0b;--card:#1f2937;--glass:rgba(255,255,255,0.03)}
